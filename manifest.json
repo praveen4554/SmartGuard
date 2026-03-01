@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Guard AI 2026",
+  "version": "5.1",
+  "description": "Real-time network security powered by on-device Gemini Nano.",
+  "permissions": [
+    "storage",
+    "notifications",
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback" 
+  ],
+  "trial_tokens": [
+    "Anl0sBuyNHIDUZKwqp4vtaKwmVsUo5ma71xLrn6e6gWEn6hfk54Ij0Dr+zZ1eIHhNxdFvucNw8EIK7ORyT0WEQEAAAB7eyJvcmlnaW4iOiJjaHJvbWUtZXh0ZW5zaW9uOi8vaWRrZHBta2ltZmVhaWlkamlucGtla29lY2FuY3BqZWUiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3ODE1NjgwMDB9"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["content-script.js"]
+  }],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "128": "icon.png"
+  }
+}
